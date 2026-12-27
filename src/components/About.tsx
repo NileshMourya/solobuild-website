@@ -21,7 +21,7 @@ export default function About() {
           </p>
           <p className="mt-4 text-ink-dim">
             I work closely with founders and businesses to design, build and
-            ship secure, scalable products — with a strong focus on clean
+            ship secure, scalable products - with a strong focus on clean
             architecture, performance and real business outcomes.
           </p>
           <ul className="mt-8 grid grid-cols-2 gap-3 text-sm text-ink-dim">

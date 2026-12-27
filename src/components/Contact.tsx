@@ -35,7 +35,7 @@ export default function Contact() {
     ].join("\n");
 
     const mailto = `mailto:${contact.email}?subject=${encodeURIComponent(
-      `New Project Inquiry — ${name}`
+      `New Project Inquiry - ${name}`
     )}&body=${encodeURIComponent(body)}`;
 
     window.location.href = mailto;

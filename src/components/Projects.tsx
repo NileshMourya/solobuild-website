@@ -70,7 +70,7 @@ export default function Projects() {
             Real Products. Real Business Requirements.
           </h2>
           <p className="mt-4 max-w-lg text-ink-dim">
-            Built to perform — every project below is live and shipped for a
+            Built to perform - every project below is live and shipped for a
             real client.
           </p>
         </Reveal>

@@ -10,14 +10,14 @@ import MobileCTA from "@/components/MobileCTA";
 // --font-sans, --font-mono) instead of next/font/google. On a machine with
 // normal internet access (Vercel, your own laptop, CI), swap the three
 // `var(--font-*)` fallback stacks in globals.css for the real Space
-// Grotesk / Inter / JetBrains Mono via next/font/google — see the commented
+// Grotesk / Inter / JetBrains Mono via next/font/google - see the commented
 // example at the bottom of globals.css.
 
 const siteUrl = "https://www.solobuild.in";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "SoloBuild — Web, Mobile & Custom Software Development",
+  title: "SoloBuild - Web, Mobile & Custom Software Development",
   description:
     "SoloBuild builds modern websites, web applications, mobile apps and custom software for businesses, startups and founders.",
   keywords: [
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   authors: [{ name: "Nilesh Mourya" }],
   alternates: { canonical: siteUrl },
   openGraph: {
-    title: "SoloBuild — Web, Mobile & Custom Software Development",
+    title: "SoloBuild - Web, Mobile & Custom Software Development",
     description:
       "SoloBuild designs and develops high-performance websites, web applications, mobile apps, dashboards and custom software.",
     url: siteUrl,
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "SoloBuild — Web, Mobile & Custom Software Development",
+    title: "SoloBuild - Web, Mobile & Custom Software Development",
     description:
       "SoloBuild designs and develops high-performance websites, web applications, mobile apps and custom software.",
     images: ["/og-image.png"],

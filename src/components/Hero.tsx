@@ -21,7 +21,7 @@ export default function Hero() {
             transition={{ duration: 0.6 }}
             className="eyebrow"
           >
-            SoloBuild — Digital Product Studio
+            SoloBuild - Digital Product Studio
           </motion.p>
 
           <motion.h1

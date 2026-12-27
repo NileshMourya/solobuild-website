@@ -37,7 +37,7 @@ export default function Testimonials() {
                 <figcaption className="mt-6 border-t border-line pt-5">
                   <p className="font-medium text-ink">{t.name}</p>
                   <p className="text-sm text-ink-dim">
-                    {t.role} — {t.company}
+                    {t.role} - {t.company}
                   </p>
                 </figcaption>
               </motion.figure>

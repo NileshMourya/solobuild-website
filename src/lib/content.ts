@@ -87,7 +87,7 @@ export const projects = [
   },
   {
     n: "03",
-    name: "CNV Money — Mobile App",
+    name: "CNV Money - Mobile App",
     tag: "React Native / Android",
     desc: "The CNV Money experience, extended to a native mobile app on the Google Play Store.",
     stack: "React Native / Node.js / REST APIs",
@@ -187,7 +187,7 @@ export const pricing = [
 export const testimonials = [
   {
     quote:
-      "Solobuild.in delivered exactly what we needed—clean design, smooth functionality, and on-time delivery. The attention to detail and understanding of our requirements were impressive. Highly recommended for anyone looking for reliable web development services.",
+      "Solobuild.in delivered exactly what we needed-clean design, smooth functionality, and on-time delivery. The attention to detail and understanding of our requirements were impressive. Highly recommended for anyone looking for reliable web development services.",
     name: "Mr. Anil Mendonca",
     role: "Chairman & Co-Founder",
     company: "CNV Money",

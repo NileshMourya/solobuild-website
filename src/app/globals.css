@@ -28,7 +28,7 @@
   /*
    * These fall back to the system font stack because this build ran in a
    * sandbox with no access to fonts.googleapis.com. On a machine with normal
-   * internet access, load the real typefaces instead — in layout.tsx:
+   * internet access, load the real typefaces instead - in layout.tsx:
    *
    *   import { Space_Grotesk, Inter, JetBrains_Mono } from "next/font/google";
    *   const spaceGrotesk = Space_Grotesk({ variable: "--font-space-grotesk", subsets: ["latin"], weight: ["500","600","700"] });
