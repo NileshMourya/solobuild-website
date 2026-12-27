@@ -41,7 +41,7 @@ export default function Navbar() {
               : "py-2"
           }`}
         >
-          {/* Logo */}
+          {/* Logo added */}
           <a
             href="#home"
             className="flex shrink-0 items-center"
